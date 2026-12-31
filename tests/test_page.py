@@ -34,7 +34,7 @@ class LivingTransmissionPage(unittest.TestCase):
 
   def test_byline_and_ticker(self):
     self.assertIn("By Jd Diamari", self.html)
-    self.assertIn("$GPI 5T", self.html)
+    self.assertIn("$GPIY 5T", self.html)
     self.assertRegex(self.html, r"class=\"byline\"")
     self.assertRegex(self.html, r"class=\"ticker\"")
 
