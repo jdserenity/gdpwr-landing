@@ -18,7 +18,7 @@ Map of this project's codebase for the maintainer: which files do what, how data
 ## Layout
 
 ```
-index.html              # brand + globe/ticker + seal + byline
+index.html              # brand + globe/ticker (links to chart image) + seal + byline
 css/styles.css          # atmosphere, type, motion, red/black earth
 assets/earth-map-natural.jpg  # original blue-marble source
 assets/earth-map.jpg          # black/red/white bake used by the globe

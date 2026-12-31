@@ -213,6 +213,7 @@ body {
   color: var(--ticker);
   text-shadow: 0 0 12px rgba(0, 230, 118, 0.35);
   white-space: nowrap;
+  text-decoration: none;
   animation: ticker-pulse 2.4s ease-in-out infinite;
 }
 

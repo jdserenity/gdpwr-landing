@@ -36,7 +36,7 @@ class LivingTransmissionPage(unittest.TestCase):
     self.assertIn("By Jd Diamari", self.html)
     self.assertIn("$GPIY 5T", self.html)
     self.assertRegex(self.html, r"class=\"byline\"")
-    self.assertRegex(self.html, r"class=\"ticker\"")
+    self.assertRegex(self.html, r"<a class=\"ticker\" href=\"https://substackcdn\.com/[^\" ]+\"[^>]*>\$GPIY 5T</a>")
 
   def test_no_cta_form_or_mailto(self):
     self.assertNotRegex(self.html, r"<form\b", re.I)
