@@ -4,7 +4,7 @@
   --mist: #c5d0d4;
   --seal: #8a969c;
   --beam: #dfe8e4;
-  --beam-core: #f4f7f5;
+  --beam-core: #a9ecff;
   --accent: #6b9e8a;
   --ticker: #00e676;
   --ticker-dim: #00a855;
@@ -138,7 +138,7 @@ body {
   line-height: var(--brand-line-height);
   letter-spacing: -0.02em;
   color: var(--beam-core);
-  text-shadow: 0 0 8px rgba(145, 230, 255, 0.55), 0 0 26px rgba(89, 207, 255, 0.38);
+  text-shadow: 0 0 12px rgba(145, 230, 255, 0.7), 0 0 36px rgba(89, 207, 255, 0.55), 0 0 70px rgba(89, 207, 255, 0.3);
   text-wrap: balance;
 }
 
