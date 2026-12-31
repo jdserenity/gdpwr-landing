@@ -48,7 +48,7 @@ body {
   z-index: 0;
   background:
     radial-gradient(120% 80% at 50% 115%, var(--ink-lift) 0%, transparent 55%),
-    radial-gradient(90% 60% at 70% -10%, #102531 0%, transparent 50%),
+    radial-gradient(90% 60% at 70% -10%, #17445b 0%, transparent 50%),
     var(--ink);
 }
 
@@ -68,8 +68,8 @@ body {
       118deg,
       transparent 0%,
       transparent 42%,
-      rgba(100, 218, 255, 0.12) 52%,
-      rgba(244, 247, 245, 0.12) 58%,
+      rgba(100, 218, 255, 0.34) 52%,
+      rgba(172, 233, 255, 0.22) 58%,
       transparent 68%
     );
   opacity: 0;
@@ -82,13 +82,14 @@ body {
   left: -10%;
   right: -10%;
   bottom: 18%;
-  height: 1px;
+  height: 2px;
+  box-shadow: 0 0 14px rgba(105, 218, 255, 0.5);
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(125, 222, 255, 0.16) 20%,
-    rgba(163, 235, 255, 0.35) 48%,
-    rgba(125, 222, 255, 0.16) 75%,
+    rgba(125, 222, 255, 0.38) 20%,
+    rgba(163, 235, 255, 0.75) 48%,
+    rgba(125, 222, 255, 0.38) 75%,
     transparent 100%
   );
   opacity: 0;
